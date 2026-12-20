@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://panchkrushnastationery.netlify.app/sitemap.xml
